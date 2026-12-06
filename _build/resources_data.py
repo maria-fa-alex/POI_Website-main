@@ -73,4 +73,13 @@ SESSIONS = [
         guide="Session_7_Motion_Work_Through_Awards_for_AI_Media.pdf",
         guide_name="Awards for AI Media",
     ),
+    dict(
+        num=8,
+        date="Sunday 6th December 2026",
+        title="Speech Structure",
+        description=("Speaker-by-speaker speech structure across all British Parliamentary roles &mdash; Prime Minister (PM), Leader of Opposition (LO), Deputy speakers (DPM/DLO), Members (MG/MO), and Whips (GW/OW) &mdash; covering definitions, framing, rebuttal, extensions, team-by-team vs. clash-by-clash weighing, and how to choose points for Opening and Closing teams."),
+        slides="Speech_Structure_Session_8.pdf",
+        guide=None,
+        guide_name=None,
+    ),
 ]

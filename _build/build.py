@@ -191,7 +191,7 @@ def ticker():
     one = "".join(f'<span class="ticker-item"><b>Motion</b>{m}</span>' for m in MOTIONS)
     return f'<div class="ticker-group">{one}</div><div class="ticker-group" aria-hidden="true">{one}</div>'
 
-VER = "3.2"
+VER = "3.3"
 ICON_LINKS = ('<link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32" />\n'
               '  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />')
 

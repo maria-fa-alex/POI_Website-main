@@ -478,6 +478,61 @@ strong { color: var(--ink); font-weight: 700; }
 }
 .status-pill a:hover { background: var(--yellow); color: var(--on-yellow); }
 
+/* Winter break / pause announcement banner */
+.break-banner {
+  background: var(--navy-brand);
+  color: #F4F1E1;
+  border-bottom: 2px solid var(--yellow);
+}
+.break-banner-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem 1rem;
+  padding-block: 0.85rem;
+  text-align: center;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.break-banner-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.7rem;
+  border-radius: var(--pill);
+  background: var(--yellow);
+  color: var(--on-yellow);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+.break-banner-text {
+  margin: 0;
+  color: #F4F1E1;
+}
+.break-banner-text strong {
+  color: var(--yellow);
+  font-weight: 700;
+}
+.break-banner-link {
+  color: #FFFFFF;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 2px;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+.break-banner-link:hover {
+  color: var(--yellow);
+}
+
 /* ---------------------------------------------------------------------
    7. MOTION TICKER
    --------------------------------------------------------------------- */
